@@ -1,0 +1,74 @@
+data_venda,pedido_id,cliente_id,produto_id,categoria,cidade,valor_unitario,quantidade
+,2000000,1250,214,Esportes,RIO DE JANEIRO,"R$ 1012,03",5
+,2000001,1032,115,Brinquedos,Fortaleza  ,"R$ 4567,11",-2
+2025-08-03,2000002,1574,201,Beleza,Fortaleza  ,"R$ 4239,77",1
+data_invalida,2000003,1777,181,Beleza,SALVADOR,"R$ 4927,35",1
+2025/13/40,2000004,1104,147,Beleza,RIO DE JANEIRO,"R$ 1373,27",-1
+2025/13/40,2000005,1826,122,Eletrônicos,Caldas Novas,"R$ 2917,77",5
+2025-10-15,2000006,1849,421,Automotivo,Fortaleza  ,"R$ 3200,10",5
+,2000007,1791,248,Brinquedos,Fortaleza  ,"R$ 669,05",4
+2025-09-23,2000008,1464,425,Automotivo,curitiba,"R$ 927,48",5
+2025/13/40,2000009,1718,449,Brinquedos,curitiba,"R$ 3010,26",5
+2025-05-23,2000010,1388,238,Moda,SALVADOR,"R$ 2105,20",10
+2025-09-23,2000011,1824,261,Beleza,são paulo,"R$ 558,29",1
+2025-10-15,2000012,1217,435,Eletrônicos,brasília,"R$ 1828,72",-1
+,2000013,1142,226,Casa e Cozinha,brasília,"R$ 3858,18",5
+2025-05-23,2000014,1141,360,Eletrônicos,RIO DE JANEIRO,"R$ 3371,46",4
+2025-09-23,2000015,1642,181,Beleza,RIO DE JANEIRO,"R$ 485,14",3
+data_invalida,2000016,1541,228,Livros,RIO DE JANEIRO,"R$ 3226,76",10
+,2000017,1787,428,Automotivo,RIO DE JANEIRO,"R$ 4498,96",5
+2025/13/40,2000018,1003,469,Casa e Cozinha,Caldas Novas,"R$ 3661,20",10
+2025-09-23,2000019,1891,420,Casa e Cozinha,Caldas Novas,"R$ 1563,64",2
+2025-05-23,2000020,1780,182,Livros,SALVADOR,"R$ 1729,19",-1
+data_invalida,2000021,1899,257,Moda,  recife ,"R$ 259,14",-1
+2025-08-03,2000022,1749,348,Brinquedos,Caldas Novas,"R$ 4747,10",2
+2025-09-23,2000023,1562,184,Casa e Cozinha,Caldas Novas,"R$ 1130,16",10
+2025-09-23,2000024,1730,259,Beleza,SALVADOR,"R$ 3566,27",4
+data_invalida,2000025,1253,215,Brinquedos,SALVADOR,"R$ 4339,57",2
+2025-10-15,2000026,1602,212,Livros,RIO DE JANEIRO,"R$ 4919,70",4
+,2000027,1032,269,Brinquedos,Caldas Novas,"R$ 582,29",2
+2025-08-03,2000028,1219,376,Esportes,anápolis,"R$ 2381,85",10
+2025-08-03,2000029,1096,149,Beleza,SALVADOR,"R$ 3974,52",4
+data_invalida,2000030,1689,434,Brinquedos,  recife ,"R$ 3467,59",1
+data_invalida,2000031,1196,197,Eletrônicos,curitiba,"R$ 2879,13",4
+data_invalida,2000032,1255,138,Eletrônicos,Caldas Novas,"R$ 1603,35",10
+2025-10-15,2000033,1095,485,Moda,curitiba,"R$ 514,83",1
+data_invalida,2000034,1885,305,Livros,curitiba,"R$ 4078,61",4
+data_invalida,2000035,1802,332,Casa e Cozinha,brasília,"R$ 117,49",5
+,2000036,1158,197,Casa e Cozinha,Fortaleza  ,"R$ 4652,84",10
+2025-10-15,2000037,1765,260,Livros,  recife ,"R$ 4844,94",1
+2025-05-23,2000038,1058,360,Brinquedos,curitiba,"R$ 4005,64",3
+2025-10-15,2000039,1413,161,Moda,  recife ,"R$ 4974,08",4
+2025-05-23,2000040,1267,204,Automotivo,Fortaleza  ,"R$ 771,53",-1
+2025/13/40,2000041,1468,261,Brinquedos,  recife ,"R$ 3342,16",5
+data_invalida,2000042,1550,209,Casa e Cozinha,curitiba,"R$ 4712,12",2
+2025/13/40,2000043,1291,180,Eletrônicos,Caldas Novas,"R$ 663,31",-1
+,2000044,1683,383,Casa e Cozinha,RIO DE JANEIRO,"R$ 2578,78",1
+2025-08-03,2000045,1760,383,Esportes,são paulo,"R$ 2266,14",2
+2025/13/40,2000046,1208,451,Casa e Cozinha,Caldas Novas,"R$ 1825,91",-1
+data_invalida,2000047,1649,316,Casa e Cozinha,  recife ,"R$ 2157,06",2
+2025-10-15,2000048,1652,234,Esportes,anápolis,"R$ 2832,98",3
+2025-05-23,2000049,1114,138,Esportes,Caldas Novas,"R$ 3603,71",1
+2025-10-15,2000050,1440,165,Livros,são paulo,"R$ 3124,74",3
+2025/13/40,2000051,1698,227,Brinquedos,SALVADOR,"R$ 426,45",4
+2025-09-23,2000052,1242,183,Esportes,brasília,"R$ 4686,52",3
+2025-10-15,2000053,1801,310,Moda,são paulo,"R$ 1569,94",-1
+2025-08-03,2000054,1879,340,Moda,Fortaleza  ,"R$ 985,48",1
+2025-09-23,2000055,1840,216,Moda,  recife ,"R$ 3870,44",5
+,2000056,1285,135,Casa e Cozinha,SALVADOR,"R$ 1682,51",-1
+,2000057,1028,159,Casa e Cozinha,curitiba,"R$ 4273,51",-1
+2025-05-23,2000058,1610,322,Automotivo,SALVADOR,"R$ 2274,04",2
+data_invalida,2000059,1590,197,Casa e Cozinha,  recife ,"R$ 4289,14",-2
+,,,,,,,
+,2000000,1250,214,Esportes,RIO DE JANEIRO,"R$ 1012,03",5
+,2000001,1032,115,Brinquedos,Fortaleza  ,"R$ 4567,11",-2
+2025-08-03,2000002,1574,201,Beleza,Fortaleza  ,"R$ 4239,77",1
+data_invalida,2000003,1777,181,Beleza,SALVADOR,"R$ 4927,35",1
+2025/13/40,2000004,1104,147,Beleza,RIO DE JANEIRO,"R$ 1373,27",-1
+2025/13/40,2000005,1826,122,Eletrônicos,Caldas Novas,"R$ 2917,77",5
+2025-10-15,2000006,1849,421,Automotivo,Fortaleza  ,"R$ 3200,10",5
+,2000007,1791,248,Brinquedos,Fortaleza  ,"R$ 669,05",4
+2025-09-23,2000008,1464,425,Automotivo,curitiba,"R$ 927,48",5
+2025/13/40,2000009,1718,449,Brinquedos,curitiba,"R$ 3010,26",5
+2025-05-23,2000010,1388,238,Moda,SALVADOR,"R$ 2105,20",10
+2025-09-23,2000011,1824,261,Beleza,são paulo,"R$ 558,29",1
